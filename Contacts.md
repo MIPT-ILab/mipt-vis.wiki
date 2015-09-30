@@ -1,0 +1,34 @@
+# Contact list #
+
+All contacts of team members are listed [here](https://spreadsheets.google.com/ccc?key=0Aki4AHdW4f_NdDM5ckNCS3NOdVd0NDVqQ3BvSkZ0Q2c&hl=en)
+There are:
+  * Name, surname
+  * E-mail(Gtalk account)
+  * Skype
+  * Jabber
+  * Other contacts
+
+# Using Jabber #
+
+There are many Jabber clients: Psy, Miranda, Gajim, Kopete... You can choose any of them, but there will be described using of Gajim because it is available on many platforms and has very simple interface.
+
+## Installing Gajim ##
+
+  1. First, [download](http://gajim.org/downloads.php) disribution for you system and install it.
+  1. When insallation finishes you will be asked for you jabber account.
+    * If you have not such account, click on **I want to register for a new account**. Then select jabber server (for MIPT students it is convinient to have an account on local **talk.mipt.ru** server). Type your desirable username and password and if there is no conflicts with this username your account will be created.
+    * If you already have a jabber account just select **I already have an account I want to use**. Then type your username, server and password.
+
+## Using conferences ##
+
+Go to **Actions->Join Group Chat...->Join new group chat**.
+Type here:
+  * Your nickname(any)
+  * Room: mipt-vis@conference.jabber.mipt.ru
+  * Password: intel
+  * Check **Join this room automatically when I connect**
+You will be prompted that bookmark has been added successfully. To start a group chat click on it in your roster window. You can manage other options for group chat trough the settings button in chat window and in the bookmark section of the actions menu.
+
+## Other features ##
+
+If you want to stay connected with contacts in other IM systems you can use ICQ/Mail.ru/XMPP transport. Also with all jabber clients you can connect to you Gmail(Gtalk) account.
