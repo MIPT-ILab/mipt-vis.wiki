@@ -8,7 +8,7 @@ Examples show recommended style and point out what we'd like to avoid.
 
 ### If-related statements ###
 
-```
+```cpp
 /* Prefer */
 if ( a == b)
 {
@@ -52,7 +52,7 @@ else if ( condition_two) // redundant line
 
 ### Loop operators ###
 
-```
+```cpp
 /* Prefer */
 for ( i = 0; i < MAX; i++)
 {
@@ -86,7 +86,7 @@ for ( i = getFirstIndex(); !isTraversalComplete(); i = updateIndexByTraversalSte
 }   
 ```
 ### Ternary conditional statement ###
-```
+```cpp
 /* Prefer */
 a = ( b > c)? d : e;
 /* Prefer */
@@ -103,14 +103,14 @@ next_element = (current_element == null)?getFirstElement():current_element->getN
 
 ### Function calls and parameters ###
 No space between function name and parameter list. Space after opening brace. If parameter list is empty put braces together.
-```
+```cpp
 /* Prefer */
 list_NewElem( curr_elem, data->getTemporaryDataP());
 /* Avoid */
 list_NewElem (curr_elem, data->getTemporaryDataP( ));
 ```
 Indent ending of long parameter list to align with first parameter. Alternatively you can place each parameter on separate line since it encourages commenting them.
-```
+```cpp
 /* Prefer */
 initializeField( getFirstFieldDefault(), getSecondFieldDefault(),
                  getThirdFieldDefault(), lastParameter());
