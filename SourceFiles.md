@@ -28,7 +28,7 @@ All source files MUST begin with comments that consists of:
 The long description is highly recommended to be added in comments after these. Especially for files with a lot of code or non-trivial functionality/internal structure.
 
 **Example:**
-```
+```cpp
 /**
  * @file:graph.cpp 
  * Implementation of graph
@@ -43,7 +43,7 @@ The long description is highly recommended to be added in comments after these. 
 All header files should have `#ifdef` protecting headers from multiple inclusion. Define should be header's file name in uppercase.
 
 **Example:**
-```
+```cpp
 #ifndef HEADER_NAME
 #define HEADER_NAME
 ...
