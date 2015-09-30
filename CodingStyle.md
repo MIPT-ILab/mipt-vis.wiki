@@ -5,15 +5,9 @@ This document lists conventions for various aspects of C/C++ coding in our proje
 # Contents #
 _NOTE: This lists all article, most of them are not present at the moment_
 
-[File Conventions](SourceFiles.md)
-> _Guidelines for file naming and internal structure_
-[Syntax Conventions](Syntax.md)
-> _Rules for how you format the code: spaces, brackets, indentation, etc..._
-[Statement Conventions](Statements.md)
-> _Rules for writing statements: if, if-else, for, while, do-while, switch, etc..._
-[Naming Conventions](Naming.md)
-> _Guidelines for how you name functions, types, variable, etc..._
-[Commenting Suggestions ](Comments.md)
-> _Guidelines for writing comments_
-[Programming Practices](Practices.md)
-> _Some common programming practices_
+[File Conventions](SourceFiles)  _Guidelines for file naming and internal structure_
+[Syntax Conventions](Syntax) _Rules for how you format the code: spaces, brackets, indentation, etc..._
+[Statement Conventions](Statements) _Rules for writing statements: if, if-else, for, while, do-while, switch, etc..._
+[Naming Conventions](Naming) _Guidelines for how you name functions, types, variable, etc..._
+[Commenting Suggestions ](Comments) _Guidelines for writing comments_
+[Programming Practices](Practices) _Some common programming practices_
