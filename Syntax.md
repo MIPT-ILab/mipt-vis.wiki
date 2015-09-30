@@ -10,7 +10,7 @@ If it cannot be done - consider breaking the line and starting a new one.
 Line breaks should try to maintain expression structure.
 
 **Example:**
-```
+```cpp
 a = b + ( VeryLongRoutineName( d + VeryVeryLongNameForSomeFunc()) 
           * ( SomeOtherFunction() + AnotherFunc( my_var, his_var) 
               - HowDoYouLikeIt() * ThatReallyComplex( real, imaginary)
@@ -23,7 +23,7 @@ a = b + ( VeryLongRoutineName( d + VeryVeryLongNameForSomeFunc())
 Indentation unit is 4 spaces. Usage of tabs is bad style and should be avoided.
 Usage of tab key however can be recomended provided that a text editor is configured to substitute tabs by 4 spaces automatically.
 **Example:**
-```
+```cpp
 if ( cond)
 {
     for ( int i = 0; i < 10; i++)
@@ -36,7 +36,8 @@ if ( cond)
 
 Usage of spaces should keep structure of expressions and statements clear.
 Space should be inserted after:
-  * Opening brace '(' if it's not followed by another brace '('. **Example:** `a = 1 + ( ( a + 1) + ( b + 2));`
+  * Opening brace '(' if it's not followed by another brace '('.  
+**Example:** `a = 1 + ( ( a + 1) + ( b + 2));`
   * Semicolon ';'
   * Comma ','
   * Opening bracket '['
@@ -45,7 +46,7 @@ Space should be inserted after:
 
 Generally, spaces should separate expressions, operators, statements, function calls.
 **Example:**
-```
+```cpp
 a = atoi( ( char*)( my_ptr + ( offset * sizeof( myStruct))));
 ```
 
@@ -57,7 +58,7 @@ However space should **NOT** be used in:
 Each curly brace is placed on a new line.
 
 **Example:**
-```
+```cpp
 /* Wrong */
 if ( condition){
     return true;
@@ -72,7 +73,7 @@ if ( condition)
 Huge blocks should have commented curly braces where possible.
 
 **Example:**
-```
+```cpp
 if ( condition == true) /** Common case */
 {
     if ( a || ( b && c))
