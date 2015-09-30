@@ -14,7 +14,7 @@ A name should begin with an uppercase letter. To distinct parts of name use uppe
 Class methods and function names shound begin with a lowercase letter and highlight parts by uppercase letters. Exception for this rule is the Constructor and Destructor for classes - they aliased to the class names.
 
 **Example:**
-```
+```cpp
 tryNotToGetWorried();
 tryNotToTurnOnTo();
 troublesThatUpsetYou();
@@ -33,7 +33,7 @@ Variables and class members should be all lowercase. Parts of name should be sep
 For private class members to let getter routines have simple name we can use suffix `_priv`.
 
 **Example:**
-```
+```cpp
 class MyClass
 {
     int num_priv;
