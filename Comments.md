@@ -9,7 +9,7 @@ In project we prefer K&R C-style comments like `/** */` and `/* */`. We use C99/
 # Comment types #
 There are several comment types that should be used in project sources.
 Here's example of various comments usage:
-```
+```cpp
 /**
  * Significant comment 
  */
@@ -31,7 +31,7 @@ void f( int my_first_parameter,   // Trailing comment
 
 ### Significant comments ###
 These are comments for routines, classes, files and text about algorithms put into sources. They generally can be seen as description of somewhat that is concept-level or implementation-independent. They also can be used to make specification by tool like doxygen and the code might not be available for reader. So they should be understandable without code at hand. Their syntax is:
-```
+```cpp
 /**
  * Class or routine description
  */
@@ -42,7 +42,7 @@ These are comments for routines, classes, files and text about algorithms put in
 ### Code comments ###
 Code comments are applied to clarify the code and imply that code is in front of the reader. In general code should be as clear that only difficult algorithms demand these comments. However if you feel your code can be somewhat hard to understand put comment with no hesitation. Or rewrite your code :) Keep it simple and comment everything that is complex by nature.
 Syntax:
-```
+```cpp
 /* Simple code comment */
 /* 
  * Long and comprehensive code description, telling you what is done by strange 
@@ -52,7 +52,7 @@ Syntax:
 
 **DO NOT COMMENT CODE**.
 Do not use comment syntax to temporary disable some code execution. use #if 0 preproccessor directive instead. Exception is one-line comment in debug process. However try to use it as less as possible. Debug prints should look like:
-```
+```cpp
 #if DEBUG
     debugPrint( "At this point value is %u\n", value);
 #endif
@@ -63,7 +63,7 @@ Do not use comment syntax to temporary disable some code execution. use #if 0 pr
 Comments that follow code in the same line. Can be **one line** only. It if prohibited to have multiline comments with `//`.
 
 **AVOID:**
-```
+```cpp
 my_var = 0;// We zeroed this variable in order to ...
            // Because ...
 
